@@ -1,0 +1,26 @@
+{
+  "name": "local_passport_website",
+  "version": "1.0.0",
+  "description": "Local Passport Website Authentication - Student ID: 22684591",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test_website.js",
+    "demo": "node demo.js",
+    "quick": "./quick_start.sh",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bcryptjs": "^3.0.2",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "mongoose": "^8.18.2",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0"
+  },
+  "keywords": ["authentication", "passport", "express", "mongodb"],
+  "author": "Tran Thi Thanh Thao (22684591)",
+  "license": "ISC"
+}
